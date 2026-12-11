@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Software engineers released a new artificial intelligence model.",
+    "label": "technology"
+  },
+  {
+    "text": "Computer chip makers expanded semiconductor production.",
+    "label": "technology"
+  },
+  {
+    "text": "A cybersecurity team patched a software vulnerability.",
+    "label": "technology"
+  },
+  {
+    "text": "Researchers improved machine learning algorithms.",
+    "label": "technology"
+  },
+  {
+    "text": "The bank reported higher quarterly profits.",
+    "label": "business"
+  },
+  {
+    "text": "Retail sales increased as consumer spending recovered.",
+    "label": "business"
+  },
+  {
+    "text": "Investors monitored stock market earnings.",
+    "label": "business"
+  },
+  {
+    "text": "The company announced a merger and revenue forecast.",
+    "label": "business"
+  },
+  {
+    "text": "The football team won its championship match.",
+    "label": "sports"
+  },
+  {
+    "text": "Basketball players trained for the tournament.",
+    "label": "sports"
+  },
+  {
+    "text": "The coach praised the athletes after the game.",
+    "label": "sports"
+  },
+  {
+    "text": "A tennis player advanced to the final round.",
+    "label": "sports"
+  }
+]

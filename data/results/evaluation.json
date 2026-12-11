@@ -1,0 +1,298 @@
+{
+  "train": 1192,
+  "validation": 298,
+  "logistic": {
+    "business": {
+      "precision": 0.9565217391304348,
+      "recall": 0.9850746268656716,
+      "f1-score": 0.9705882352941176,
+      "support": 67.0
+    },
+    "entertainment": {
+      "precision": 0.9649122807017544,
+      "recall": 1.0,
+      "f1-score": 0.9821428571428571,
+      "support": 55.0
+    },
+    "politics": {
+      "precision": 1.0,
+      "recall": 0.9636363636363636,
+      "f1-score": 0.9814814814814815,
+      "support": 55.0
+    },
+    "sport": {
+      "precision": 0.9857142857142858,
+      "recall": 1.0,
+      "f1-score": 0.9928057553956835,
+      "support": 69.0
+    },
+    "tech": {
+      "precision": 0.9591836734693877,
+      "recall": 0.9038461538461539,
+      "f1-score": 0.9306930693069307,
+      "support": 52.0
+    },
+    "accuracy": 0.9731543624161074,
+    "macro avg": {
+      "precision": 0.9732663958031725,
+      "recall": 0.9705114288696379,
+      "f1-score": 0.9715422797242141,
+      "support": 298.0
+    },
+    "weighted avg": {
+      "precision": 0.9733186868960723,
+      "recall": 0.9731543624161074,
+      "f1-score": 0.9729140507225068,
+      "support": 298.0
+    }
+  },
+  "naive_bayes": {
+    "business": {
+      "precision": 0.9285714285714286,
+      "recall": 0.9701492537313433,
+      "f1-score": 0.948905109489051,
+      "support": 67.0
+    },
+    "entertainment": {
+      "precision": 1.0,
+      "recall": 0.9454545454545454,
+      "f1-score": 0.9719626168224299,
+      "support": 55.0
+    },
+    "politics": {
+      "precision": 0.9433962264150944,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.9259259259259259,
+      "support": 55.0
+    },
+    "sport": {
+      "precision": 0.9452054794520548,
+      "recall": 1.0,
+      "f1-score": 0.971830985915493,
+      "support": 69.0
+    },
+    "tech": {
+      "precision": 0.96,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.9411764705882353,
+      "support": 52.0
+    },
+    "accuracy": 0.9530201342281879,
+    "macro avg": {
+      "precision": 0.9554346268877156,
+      "recall": 0.9495543262707441,
+      "f1-score": 0.9519602217482271,
+      "support": 298.0
+    },
+    "weighted avg": {
+      "precision": 0.9538263632527104,
+      "recall": 0.9530201342281879,
+      "f1-score": 0.9528792841801451,
+      "support": 298.0
+    }
+  },
+  "lda": [
+    [
+      "said",
+      "mr",
+      "government",
+      "labour",
+      "people",
+      "blair",
+      "election",
+      "minister"
+    ],
+    [
+      "world",
+      "year",
+      "new",
+      "said",
+      "band",
+      "album",
+      "record",
+      "time"
+    ],
+    [
+      "said",
+      "year",
+      "growth",
+      "economy",
+      "market",
+      "sales",
+      "economic",
+      "2004"
+    ],
+    [
+      "said",
+      "set",
+      "year",
+      "broadband",
+      "number",
+      "open",
+      "roddick",
+      "australian"
+    ],
+    [
+      "film",
+      "best",
+      "said",
+      "awards",
+      "year",
+      "director",
+      "actor",
+      "films"
+    ],
+    [
+      "said",
+      "game",
+      "england",
+      "time",
+      "half",
+      "win",
+      "club",
+      "ireland"
+    ],
+    [
+      "said",
+      "people",
+      "mobile",
+      "technology",
+      "new",
+      "use",
+      "phone",
+      "music"
+    ],
+    [
+      "said",
+      "company",
+      "firm",
+      "china",
+      "countries",
+      "india",
+      "aid",
+      "deal"
+    ],
+    [
+      "said",
+      "mr",
+      "ukip",
+      "party",
+      "kilroy",
+      "silk",
+      "uk",
+      "children"
+    ],
+    [
+      "said",
+      "mr",
+      "court",
+      "company",
+      "fraud",
+      "yukos",
+      "case",
+      "charges"
+    ]
+  ],
+  "nmf": [
+    [
+      "england",
+      "ireland",
+      "wales",
+      "france",
+      "game",
+      "robinson",
+      "rugby",
+      "nations"
+    ],
+    [
+      "labour",
+      "mr",
+      "election",
+      "blair",
+      "brown",
+      "party",
+      "prime",
+      "minister"
+    ],
+    [
+      "mobile",
+      "phone",
+      "phones",
+      "music",
+      "digital",
+      "mobiles",
+      "people",
+      "technology"
+    ],
+    [
+      "film",
+      "best",
+      "awards",
+      "award",
+      "actor",
+      "oscar",
+      "director",
+      "actress"
+    ],
+    [
+      "growth",
+      "economy",
+      "economic",
+      "sales",
+      "dollar",
+      "rates",
+      "rate",
+      "year"
+    ],
+    [
+      "said",
+      "mr",
+      "government",
+      "company",
+      "law",
+      "eu",
+      "firm",
+      "yukos"
+    ],
+    [
+      "chelsea",
+      "united",
+      "liverpool",
+      "club",
+      "league",
+      "arsenal",
+      "game",
+      "mourinho"
+    ],
+    [
+      "band",
+      "album",
+      "music",
+      "chart",
+      "number",
+      "song",
+      "single",
+      "elvis"
+    ],
+    [
+      "champion",
+      "olympic",
+      "holmes",
+      "world",
+      "indoor",
+      "open",
+      "seed",
+      "athens"
+    ],
+    [
+      "search",
+      "microsoft",
+      "software",
+      "users",
+      "net",
+      "people",
+      "spyware",
+      "broadband"
+    ]
+  ]
+}
